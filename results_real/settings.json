@@ -1,0 +1,39 @@
+{
+  "input": "images",
+  "out": "results_real",
+  "deltas": [
+    16,
+    24,
+    40
+  ],
+  "qualities": [
+    95,
+    85,
+    75
+  ],
+  "seed": 2026,
+  "min_mismatches": 1,
+  "block_size": 8,
+  "positions": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "source": "educational QIM baseline, NOT original-paper reproduction",
+  "metrics_unit": "8x8 block; ground truth is any actually modified pixel",
+  "jpeg_truth": "pre-JPEG intentional edits; JPEG differences are not labeled edits",
+  "numpy_version": "2.6.0"
+}

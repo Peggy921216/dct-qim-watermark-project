@@ -1,0 +1,9 @@
+test_ground_truth_is_block_aligned (test_project.FunctionalTests.test_ground_truth_is_block_aligned) ... ok
+test_invalid_input (test_project.FunctionalTests.test_invalid_input) ... ok
+test_metrics_known_counts_and_undefined_cases (test_project.FunctionalTests.test_metrics_known_counts_and_undefined_cases) ... ok
+test_saved_png_roundtrip_and_correct_seed (test_project.FunctionalTests.test_saved_png_roundtrip_and_correct_seed) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.012s
+
+OK
