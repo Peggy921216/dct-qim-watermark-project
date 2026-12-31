@@ -150,15 +150,10 @@ python3 -m venv .venv
 
 資料僅九張、修改位置固定，未評估旋轉／縮放／裁切同步問題。每區塊四位的局部檢查不提供 MAC、簽章或加密，也沒有密碼學不可偽造性保證。後續可增加圖片、修改位置及重複試驗，觀察參數選擇的穩定性。
 
-## 報告、簡報與影片
+## 影片
 
-- [書面報告PDF（10頁）](reports/technical_report.pdf)／[Word原稿](reports/technical_report.docx)
-- [PowerPoint（本次上傳的13頁版本）](reports/presentation.pptx)
-- [成果影片（5分鐘，1080p，內嵌字幕）](reports/presentation_video.mp4)／[字幕SRT](reports/video_subtitles.srt)
+- [成果影片（5分鐘，1080p，內嵌字幕）](https://drive.google.com/file/d/1Xqwvk5R79DNsgtgs-esF2bGDMxfgiLAV/view?usp=drive_link)
 
-若GitHub不直接播放MP4，可開啟檔案後下載觀看。上述為儲存庫內相對連結；若另上傳影片平台，可把實際可供教師觀看的網址補在此處。
 
-## 繳交版本
 
-依 [GitHub 上傳與繳交步驟](docs/GITHUB_SUBMISSION.md) 建立儲存庫，再提交實際 Repository URL。私人儲存庫需邀請教師帳號並確認已接受邀請。
 
